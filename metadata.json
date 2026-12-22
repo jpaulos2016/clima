@@ -1,0 +1,6 @@
+{
+  "name": "TrilhaClima",
+  "description": "Painel de clima multi-operadora, cidades vizinhas e análise de rotas de mountain bike com IA, ideal para servidor Debian.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
